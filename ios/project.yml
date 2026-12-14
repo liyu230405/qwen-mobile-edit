@@ -1,0 +1,95 @@
+name: QwenMobileEdit
+options:
+  bundleIdPrefix: com.liyu.qwenmobileedit
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    CODE_SIGN_STYLE: Automatic
+targets:
+  QwenMobileEdit:
+    type: application
+    platform: iOS
+    sources:
+      - path: QwenMobileEdit
+      - path: Shared
+    dependencies:
+      - target: QwenShare
+        embed: true
+    info:
+      path: QwenMobileEdit/Info.plist
+      properties:
+        UILaunchScreen: {}
+        CFBundleDisplayName: Qwen编辑
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        NSPhotoLibraryUsageDescription: 用于选择要编辑的图片
+        NSCameraUsageDescription: 用于拍照后编辑图片
+        NSPhotoLibraryAddUsageDescription: 用于把生成结果保存到相册
+        CFBundleURLTypes:
+          - CFBundleURLName: com.liyu.qwenmobileedit
+            CFBundleURLSchemes: [qwenedit]
+    entitlements:
+      path: QwenMobileEdit/QwenMobileEdit.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.liyu.qwenmobileedit]
+    settings:
+      base:
+        CODE_SIGN_IDENTITY: iPhone Developer
+        PRODUCT_BUNDLE_IDENTIFIER: com.liyu.qwenmobileedit
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
+  QwenShare:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: QwenShare
+      - path: Shared
+    info:
+      path: QwenShare/Info.plist
+      properties:
+        CFBundleDisplayName: Qwen编辑
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsImageWithMaxCount: 6
+    entitlements:
+      path: QwenShare/QwenShare.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.liyu.qwenmobileedit]
+    settings:
+      base:
+        CODE_SIGN_IDENTITY: iPhone Developer
+        PRODUCT_BUNDLE_IDENTIFIER: com.liyu.qwenmobileedit.share
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+  QwenMobileEditUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: QwenMobileEditUITests
+    dependencies:
+      - target: QwenMobileEdit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liyu.qwenmobileedit.uitests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: QwenMobileEdit
+        SWIFT_VERSION: "5.0"
+schemes:
+  QwenMobileEdit:
+    build:
+      targets:
+        QwenMobileEdit: all
+    test:
+      targets:
+        - QwenMobileEditUITests

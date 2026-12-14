@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3C4A3B6330F2161ABD723D6D /* UITestSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185B526CF8D2ABA869608F2A /* UITestSeed.swift */; };
+		50988A0BC91162DE35ECA954 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 644AF317273F55D4E81C209F /* CameraPicker.swift */; };
+		65D584A1FCA8DDA2F5517DFC /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B3DA148EE4C74BCA895E94 /* ShareViewController.swift */; };
+		78C36A54253D29B6B14C2405 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A45E051F725F1D5D028170B9 /* ContentView.swift */; };
+		78D894A9EF52EE3EE8C8ABC3 /* Cards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B19111F31BFE74C6457817F /* Cards.swift */; };
+		864A2D17985D59E87BAA4E05 /* QwenShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 37095E44B416AF3C706EEBDC /* QwenShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9294E46660648606EC7B7D0B /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E499353AD3D7C073E628E6 /* AppGroup.swift */; };
+		A14558F4FC651B5A8C1207A8 /* CardViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E89A7A2511DA710ABB86888 /* CardViews.swift */; };
+		AC8B4AFE7264EB77677A4BF0 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA439FE1E7025837EC1F46DB /* APIClient.swift */; };
+		B4BC33C1A778ADF67882486B /* QwenMobileEditApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A6B5FBEB2C98445F90F98C6 /* QwenMobileEditApp.swift */; };
+		BDEADBB6CFB370539FF1E392 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F9D1D00B7EC14B86585686 /* LocalStore.swift */; };
+		BF8A13B34D90DCC85E5887A3 /* PromptInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E4BECFA468737AB73B5FA4 /* PromptInput.swift */; };
+		C5F74E55BA82141580B6A644 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E499353AD3D7C073E628E6 /* AppGroup.swift */; };
+		D5EDB22E8D1B182AD2F54C6E /* Cards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B19111F31BFE74C6457817F /* Cards.swift */; };
+		FCBCE85E1C617D273B3957BA /* MainFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A08713CBC269E48A47963AA /* MainFlowTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9C0EF11E87E6429EBEE598C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FC5E15AD1C482A37C762A10 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B530A54E860848B7A3B4D57D;
+			remoteInfo = QwenMobileEdit;
+		};
+		B37B72501EB87E895F7E6C8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FC5E15AD1C482A37C762A10 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6AE33B3615EA1F687E80A880;
+			remoteInfo = QwenShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		625B30B4A5F8B796249CDB7D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				864A2D17985D59E87BAA4E05 /* QwenShare.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00B06EC3FC17928586AA4162 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		04F9D1D00B7EC14B86585686 /* LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStore.swift; sourceTree = "<group>"; };
+		0A6B5FBEB2C98445F90F98C6 /* QwenMobileEditApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QwenMobileEditApp.swift; sourceTree = "<group>"; };
+		17B3DA148EE4C74BCA895E94 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		185B526CF8D2ABA869608F2A /* UITestSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestSeed.swift; sourceTree = "<group>"; };
+		37095E44B416AF3C706EEBDC /* QwenShare.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = QwenShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A08713CBC269E48A47963AA /* MainFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainFlowTests.swift; sourceTree = "<group>"; };
+		4B19111F31BFE74C6457817F /* Cards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cards.swift; sourceTree = "<group>"; };
+		4E89A7A2511DA710ABB86888 /* CardViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardViews.swift; sourceTree = "<group>"; };
+		644AF317273F55D4E81C209F /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		64F10FAB3E31AC6B485C6417 /* QwenMobileEdit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QwenMobileEdit.entitlements; sourceTree = "<group>"; };
+		699B5E0FD78D3D8CE7983FC3 /* QwenMobileEdit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = QwenMobileEdit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C7063481E22ED5925037487 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A0E4BECFA468737AB73B5FA4 /* PromptInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptInput.swift; sourceTree = "<group>"; };
+		A45E051F725F1D5D028170B9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B92D2651FD870692E016A3B3 /* QwenMobileEditUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = QwenMobileEditUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA439FE1E7025837EC1F46DB /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		D794E8FA763B1CD6542AEFF9 /* QwenShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QwenShare.entitlements; sourceTree = "<group>"; };
+		E5E499353AD3D7C073E628E6 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		12926273D77697BFF77E2ED1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E5E499353AD3D7C073E628E6 /* AppGroup.swift */,
+				4B19111F31BFE74C6457817F /* Cards.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8AF7D7B327E9092AE75E5680 = {
+			isa = PBXGroup;
+			children = (
+				D9E66426E349093E1E038A12 /* QwenMobileEdit */,
+				D2FF391BA6FDB4598387D782 /* QwenMobileEditUITests */,
+				920EAFE8FC30C9539CDC25D1 /* QwenShare */,
+				12926273D77697BFF77E2ED1 /* Shared */,
+				BDA1829418F7D9CBA6A78C2B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		920EAFE8FC30C9539CDC25D1 /* QwenShare */ = {
+			isa = PBXGroup;
+			children = (
+				00B06EC3FC17928586AA4162 /* Info.plist */,
+				D794E8FA763B1CD6542AEFF9 /* QwenShare.entitlements */,
+				17B3DA148EE4C74BCA895E94 /* ShareViewController.swift */,
+			);
+			path = QwenShare;
+			sourceTree = "<group>";
+		};
+		BDA1829418F7D9CBA6A78C2B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				699B5E0FD78D3D8CE7983FC3 /* QwenMobileEdit.app */,
+				B92D2651FD870692E016A3B3 /* QwenMobileEditUITests.xctest */,
+				37095E44B416AF3C706EEBDC /* QwenShare.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D2FF391BA6FDB4598387D782 /* QwenMobileEditUITests */ = {
+			isa = PBXGroup;
+			children = (
+				4A08713CBC269E48A47963AA /* MainFlowTests.swift */,
+			);
+			path = QwenMobileEditUITests;
+			sourceTree = "<group>";
+		};
+		D9E66426E349093E1E038A12 /* QwenMobileEdit */ = {
+			isa = PBXGroup;
+			children = (
+				CA439FE1E7025837EC1F46DB /* APIClient.swift */,
+				644AF317273F55D4E81C209F /* CameraPicker.swift */,
+				4E89A7A2511DA710ABB86888 /* CardViews.swift */,
+				A45E051F725F1D5D028170B9 /* ContentView.swift */,
+				8C7063481E22ED5925037487 /* Info.plist */,
+				04F9D1D00B7EC14B86585686 /* LocalStore.swift */,
+				A0E4BECFA468737AB73B5FA4 /* PromptInput.swift */,
+				64F10FAB3E31AC6B485C6417 /* QwenMobileEdit.entitlements */,
+				0A6B5FBEB2C98445F90F98C6 /* QwenMobileEditApp.swift */,
+				185B526CF8D2ABA869608F2A /* UITestSeed.swift */,
+			);
+			path = QwenMobileEdit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		070EF63E8FB617541CA0CC4E /* QwenMobileEditUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CC54E7416823B5FE99C64EE /* Build configuration list for PBXNativeTarget "QwenMobileEditUITests" */;
+			buildPhases = (
+				036EEA775823A3A6C3FA8E88 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B491B056FEE4B41395B41103 /* PBXTargetDependency */,
+			);
+			name = QwenMobileEditUITests;
+			packageProductDependencies = (
+			);
+			productName = QwenMobileEditUITests;
+			productReference = B92D2651FD870692E016A3B3 /* QwenMobileEditUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6AE33B3615EA1F687E80A880 /* QwenShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75F6F4E94D434AD10A9A35C6 /* Build configuration list for PBXNativeTarget "QwenShare" */;
+			buildPhases = (
+				7E17BFD40A5216317266F229 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QwenShare;
+			packageProductDependencies = (
+			);
+			productName = QwenShare;
+			productReference = 37095E44B416AF3C706EEBDC /* QwenShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B530A54E860848B7A3B4D57D /* QwenMobileEdit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA7288E110CCAC16384FB4B3 /* Build configuration list for PBXNativeTarget "QwenMobileEdit" */;
+			buildPhases = (
+				E9E135C2D422DAA99AE58C63 /* Sources */,
+				625B30B4A5F8B796249CDB7D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8BD160D16977F6808219B2AB /* PBXTargetDependency */,
+			);
+			name = QwenMobileEdit;
+			packageProductDependencies = (
+			);
+			productName = QwenMobileEdit;
+			productReference = 699B5E0FD78D3D8CE7983FC3 /* QwenMobileEdit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FC5E15AD1C482A37C762A10 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					070EF63E8FB617541CA0CC4E = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = B530A54E860848B7A3B4D57D;
+					};
+					6AE33B3615EA1F687E80A880 = {
+						ProvisioningStyle = Automatic;
+					};
+					B530A54E860848B7A3B4D57D = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8C860D53D35AE52084DFA9A8 /* Build configuration list for PBXProject "QwenMobileEdit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8AF7D7B327E9092AE75E5680;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BDA1829418F7D9CBA6A78C2B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B530A54E860848B7A3B4D57D /* QwenMobileEdit */,
+				070EF63E8FB617541CA0CC4E /* QwenMobileEditUITests */,
+				6AE33B3615EA1F687E80A880 /* QwenShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		036EEA775823A3A6C3FA8E88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCBCE85E1C617D273B3957BA /* MainFlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E17BFD40A5216317266F229 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5F74E55BA82141580B6A644 /* AppGroup.swift in Sources */,
+				D5EDB22E8D1B182AD2F54C6E /* Cards.swift in Sources */,
+				65D584A1FCA8DDA2F5517DFC /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9E135C2D422DAA99AE58C63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC8B4AFE7264EB77677A4BF0 /* APIClient.swift in Sources */,
+				9294E46660648606EC7B7D0B /* AppGroup.swift in Sources */,
+				50988A0BC91162DE35ECA954 /* CameraPicker.swift in Sources */,
+				A14558F4FC651B5A8C1207A8 /* CardViews.swift in Sources */,
+				78D894A9EF52EE3EE8C8ABC3 /* Cards.swift in Sources */,
+				78C36A54253D29B6B14C2405 /* ContentView.swift in Sources */,
+				BDEADBB6CFB370539FF1E392 /* LocalStore.swift in Sources */,
+				BF8A13B34D90DCC85E5887A3 /* PromptInput.swift in Sources */,
+				B4BC33C1A778ADF67882486B /* QwenMobileEditApp.swift in Sources */,
+				3C4A3B6330F2161ABD723D6D /* UITestSeed.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8BD160D16977F6808219B2AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6AE33B3615EA1F687E80A880 /* QwenShare */;
+			targetProxy = B37B72501EB87E895F7E6C8F /* PBXContainerItemProxy */;
+		};
+		B491B056FEE4B41395B41103 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B530A54E860848B7A3B4D57D /* QwenMobileEdit */;
+			targetProxy = 9C0EF11E87E6429EBEE598C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2867655491B25EA41E0DC406 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = QwenShare/QwenShare.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = QwenShare/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liyu.qwenmobileedit.share;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		293CF316CD277C3B89AFA3C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6976B7A8113E7EA16EABDFE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = QwenMobileEdit/QwenMobileEdit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = QwenMobileEdit/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liyu.qwenmobileedit;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7B18AE0336DE7BA08FAEF7DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = QwenMobileEdit/QwenMobileEdit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = QwenMobileEdit/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liyu.qwenmobileedit;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8E9F4B7089C6EA6B8EFBC2E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liyu.qwenmobileedit.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = QwenMobileEdit;
+			};
+			name = Release;
+		};
+		AF1DD35851793831DBFB4D4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = QwenShare/QwenShare.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = QwenShare/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liyu.qwenmobileedit.share;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C84FB8E7E705A81F25F0E0B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liyu.qwenmobileedit.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = QwenMobileEdit;
+			};
+			name = Debug;
+		};
+		F178E585CE040CFF201EBAF1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0CC54E7416823B5FE99C64EE /* Build configuration list for PBXNativeTarget "QwenMobileEditUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C84FB8E7E705A81F25F0E0B4 /* Debug */,
+				8E9F4B7089C6EA6B8EFBC2E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		75F6F4E94D434AD10A9A35C6 /* Build configuration list for PBXNativeTarget "QwenShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2867655491B25EA41E0DC406 /* Debug */,
+				AF1DD35851793831DBFB4D4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C860D53D35AE52084DFA9A8 /* Build configuration list for PBXProject "QwenMobileEdit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				293CF316CD277C3B89AFA3C1 /* Debug */,
+				F178E585CE040CFF201EBAF1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA7288E110CCAC16384FB4B3 /* Build configuration list for PBXNativeTarget "QwenMobileEdit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B18AE0336DE7BA08FAEF7DF /* Debug */,
+				6976B7A8113E7EA16EABDFE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1FC5E15AD1C482A37C762A10 /* Project object */;
+}
